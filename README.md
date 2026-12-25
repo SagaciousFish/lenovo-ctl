@@ -10,6 +10,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4?logo=windows&logoColor=white)
 ![Daemon](https://img.shields.io/badge/Background%20Daemon-None-2EA043)
 ![Driver](https://img.shields.io/badge/Driver-AcpiVpc.sys%20%2F%20EnergyDrv-555555)
+![License](https://img.shields.io/badge/License-MIT-blue)
 
 </div>
 
@@ -195,3 +196,9 @@ with LenovoController() as ctl:
 # 运行离线单元测试（基于 FakeEnergyDrv / FakeScm / FakeWmi，不操作真实硬件）
 uv run --with pywin32 python -m unittest discover -s tests -v
 ```
+
+---
+
+## License
+
+MIT License — 详见 [LICENSE](LICENSE)。
