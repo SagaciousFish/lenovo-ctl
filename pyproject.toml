@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lenovo-ctl"
+version = "0.2.0"
+description = 'Layered EC and hardware control CLI for Lenovo ThinkBook / IdeaPad (\\.\EnergyDrv, SCM, WMI)'
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pywin32>=308; sys_platform == 'win32'",
+]
+
+[project.scripts]
+lenovo-ctl = "lenovo_ctl.cli.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lenovo_ctl"]
